@@ -1,0 +1,5 @@
+apiVersion: V2 # the chart API-Version. It it required field
+name: nginx #chart name
+version: 1.0.0  #mention the version of the chart
+description: nginx helm chart preparation
+appVersion: 1.0.1 # application vwersion
